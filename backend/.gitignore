@@ -1,0 +1,90 @@
+# =========================
+
+# Environment / Secrets
+
+# =========================
+
+.env
+.env.*
+!.env.example
+
+token.json
+
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*.pyo
+
+.venv/
+.venv311/
+venv/
+env/
+
+*.pyc
+
+# =========================
+
+# TensorFlow / Native binaries
+
+# =========================
+
+*.dll
+*.pyd
+
+# =========================
+
+# Java / Maven / Gradle
+
+# =========================
+
+target/
+build/
+*.class
+.gradle/
+
+# =========================
+
+# IDE
+
+# =========================
+
+.idea/
+.vscode/
+*.iml
+
+# =========================
+
+# OS
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Temporary / Generated
+
+# =========================
+
+*.log
+*.tmp
+*.cache
+EOF
+
+# =========================
+
+# Project documentation
+
+# =========================
+
+# Keep these files if they are useful project documentation.
+
+# PROJECT_GUIDE_A_TO_Z.md
+
+# AI_AGENT_MEMO.md

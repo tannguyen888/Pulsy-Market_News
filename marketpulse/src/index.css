@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 47% 98%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 145 63% 41%;
+    --primary-foreground: 40 47% 98%;
+    --secondary: 40 33% 94%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 40 33% 94%;
+    --muted-foreground: 40 10% 45%;
+    --accent: 45 90% 50%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 6 78% 52%;
+    --destructive-foreground: 40 47% 98%;
+    --border: 40 28% 88%;
+    --input: 40 28% 88%;
+    --ring: 145 63% 41%;
+    --chart-1: 145 63% 41%;
+    --chart-2: 45 90% 50%;
+    --chart-3: 32 90% 51%;
+    --chart-4: 6 78% 52%;
+    --chart-5: 200 70% 50%;
+    --radius: 1rem;
+    --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --font-body: 'Quicksand', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --sidebar-background: 40 33% 94%;
+    --sidebar-foreground: 40 10% 45%;
+    --sidebar-primary: 145 63% 41%;
+    --sidebar-primary-foreground: 40 47% 98%;
+    --sidebar-accent: 40 33% 94%;
+    --sidebar-accent-foreground: 0 0% 10%;
+    --sidebar-border: 40 28% 88%;
+    --sidebar-ring: 145 63% 41%;
+  }
+
+  .dark {
+    --background: 40 47% 98%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 145 63% 41%;
+    --primary-foreground: 40 47% 98%;
+    --secondary: 40 33% 94%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 40 33% 94%;
+    --muted-foreground: 40 10% 45%;
+    --accent: 45 90% 50%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 6 78% 52%;
+    --destructive-foreground: 40 47% 98%;
+    --border: 40 28% 88%;
+    --input: 40 28% 88%;
+    --ring: 145 63% 41%;
+    --chart-1: 145 63% 41%;
+    --chart-2: 45 90% 50%;
+    --chart-3: 32 90% 51%;
+    --chart-4: 6 78% 52%;
+    --chart-5: 200 70% 50%;
+    --sidebar-background: 40 33% 94%;
+    --sidebar-foreground: 40 10% 45%;
+    --sidebar-primary: 145 63% 41%;
+    --sidebar-primary-foreground: 40 47% 98%;
+    --sidebar-accent: 40 33% 94%;
+    --sidebar-accent-foreground: 0 0% 10%;
+    --sidebar-border: 40 28% 88%;
+    --sidebar-ring: 145 63% 41%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    color-scheme: light;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+  .tabular-nums { font-variant-numeric: tabular-nums; }
+}

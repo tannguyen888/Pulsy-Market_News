@@ -1,0 +1,217 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hello",
+        "Hi",
+        "Hey",
+        "Greetings",
+        "What's up?",
+        "xin chao",
+        "chao ban",
+        "hello bot"
+      ],
+      "responses": [
+        "Hello! I am your MarketPulse assistant.",
+        "Hi there! I can help with market news and buy/sell ideas.",
+        "Hey! Ask me about stocks, crypto, gold, or forex."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "tam biet", "hen gap lai"],
+      "responses": ["Goodbye!", "See you later!", "Bye!", "Tam biet, chuc ban giao dich tot."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "cam on", "rat huu ich"],
+      "responses": ["You're welcome!", "Happy to help!", "No problem!", "Rat vui duoc ho tro ban."]
+    },
+    {
+      "tag": "bot_capabilities",
+      "patterns": [
+        "ban lam duoc gi",
+        "what can you do",
+        "help me",
+        "huong dan su dung",
+        "cac chuc nang"
+      ],
+      "responses": [
+        "I can provide latest market news, summarize sentiment, explain risks, and suggest buy/sell/hold ideas.",
+        "You can ask me for: market update, symbol analysis, portfolio risk, and buy or sell signals."
+      ]
+    },
+    {
+      "tag": "market_overview",
+      "patterns": [
+        "market update",
+        "tong quan thi truong",
+        "thi truong hom nay the nao",
+        "latest market news",
+        "cap nhat thi truong"
+      ],
+      "responses": [
+        "I can provide a quick market overview by asset class: stocks, crypto, gold, and forex.",
+        "Market overview ready. Tell me which market you want first: VN stocks, Binance crypto, gold, or forex."
+      ]
+    },
+    {
+      "tag": "news_by_asset",
+      "patterns": [
+        "tin moi nhat co phieu",
+        "tin moi nhat crypto",
+        "tin moi nhat vang",
+        "tin moi nhat forex",
+        "news for stocks",
+        "news for binance"
+      ],
+      "responses": [
+        "Sure. I will return latest news and sentiment for that asset category.",
+        "Got it. I can filter fresh news by category and priority (breaking, high, normal)."
+      ]
+    },
+    {
+      "tag": "symbol_analysis",
+      "patterns": [
+        "phan tich ma",
+        "analyze symbol",
+        "BTC nen mua khong",
+        "VNINDEX outlook",
+        "nhan dinh cho symbol"
+      ],
+      "responses": [
+        "Please provide the symbol and timeframe (intraday, swing, long-term) so I can analyze it.",
+        "I can analyze trend, momentum, and sentiment for your symbol."
+      ]
+    },
+    {
+      "tag": "buy_sell_prediction",
+      "patterns": [
+        "nen mua hay ban",
+        "buy or sell",
+        "du doan mua ban",
+        "co nen vao lenh",
+        "signal cho toi"
+      ],
+      "responses": [
+        "I can suggest Buy, Sell, or Hold with confidence score and key reasons.",
+        "Please send symbol, timeframe, and risk level (low, medium, high) so I can generate a trading signal."
+      ]
+    },
+    {
+      "tag": "buy_signal_explain",
+      "patterns": [
+        "tai sao buy",
+        "vi sao nen mua",
+        "explain buy signal",
+        "ly do mua"
+      ],
+      "responses": [
+        "A buy idea is usually based on trend continuation, positive sentiment, and acceptable risk/reward.",
+        "I will show support/resistance, momentum context, and confidence before suggesting Buy."
+      ]
+    },
+    {
+      "tag": "sell_signal_explain",
+      "patterns": [
+        "tai sao sell",
+        "vi sao nen ban",
+        "explain sell signal",
+        "ly do ban"
+      ],
+      "responses": [
+        "A sell idea may come from trend weakness, bearish news flow, or risk control trigger.",
+        "I will include stop-loss logic and downside risks when suggesting Sell."
+      ]
+    },
+    {
+      "tag": "risk_profile",
+      "patterns": [
+        "muc do rui ro",
+        "risk profile",
+        "toi chap nhan rui ro thap",
+        "toi chap nhan rui ro cao",
+        "chon risk level"
+      ],
+      "responses": [
+        "Please choose your risk level: low, medium, or high. I will adjust signal strictness.",
+        "Risk profile saved. I will tailor buy/sell suggestions to your tolerance."
+      ]
+    },
+    {
+      "tag": "position_sizing",
+      "patterns": [
+        "phan bo von",
+        "position size",
+        "vao bao nhieu von",
+        "risk per trade",
+        "quan tri von"
+      ],
+      "responses": [
+        "I can suggest position sizing based on your risk per trade and stop-loss distance.",
+        "Tell me account size and max loss per trade, and I will calculate a suggested position size."
+      ]
+    },
+    {
+      "tag": "portfolio_review",
+      "patterns": [
+        "xem danh muc",
+        "portfolio review",
+        "danh muc cua toi on khong",
+        "kiem tra danh muc"
+      ],
+      "responses": [
+        "I can review your portfolio concentration, correlation, and risk hotspots.",
+        "Send your holdings and weights, and I will suggest rebalance ideas."
+      ]
+    },
+    {
+      "tag": "price_alert",
+      "patterns": [
+        "tao canh bao gia",
+        "price alert",
+        "bao toi khi gia cham",
+        "dat canh bao"
+      ],
+      "responses": [
+        "I can help set alert conditions by price level, percentage move, or volatility spike.",
+        "Share symbol and trigger condition, and I will create an alert format for you."
+      ]
+    },
+    {
+      "tag": "market_schedule",
+      "patterns": [
+        "gio mo cua thi truong",
+        "lich thi truong",
+        "khi nao update tin",
+        "market schedule"
+      ],
+      "responses": [
+        "MarketPulse can auto-update by market time slots for VN market and Binance.",
+        "I can tell you the next scheduled update time in Asia/Ho_Chi_Minh timezone."
+      ]
+    },
+    {
+      "tag": "fallback_unknown",
+      "patterns": ["???", "khong hieu", "not sure", "what", "sao co"],
+      "responses": [
+        "I did not fully understand. Try asking: market update, analyze symbol, or buy or sell signal.",
+        "Please rephrase and include symbol + timeframe for better analysis."
+      ]
+    },
+    {
+      "tag": "disclaimer",
+      "patterns": [
+        "co phai loi khuyen dau tu",
+        "financial advice",
+        "cam ket loi nhuan",
+        "bao dam loi"
+      ],
+      "responses": [
+        "These insights are informational only, not guaranteed investment advice.",
+        "Always verify data and manage risk; no strategy guarantees profit."
+      ]
+    }
+  ]
+}

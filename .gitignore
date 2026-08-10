@@ -1,0 +1,12 @@
+# Python virtual environments
+.venv/
+.venv*/
+backend/.venv311/
+
+# Node dependencies
+node_modules/
+marketpulse/node_modules/
+
+# Python caches
+__pycache__/
+*.pyc
